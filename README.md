@@ -154,13 +154,3 @@ call didn't originate inside a CrewAI `Agent` (e.g., a direct `LLM.call(...)`
 or a tool callback). For this app every call is from an Agent so this should
 never trigger, but it's worth knowing if you extend the crew.
 
-## Where to go from here
-
-- Read `../crewai-mb-blog.md` for the full step-by-step tutorial, including
-  the UI walkthrough for each Kong resource.
-- Add per-task or per-tool billing by listening to `TaskCompletedEvent` or
-  `ToolUsageFinishedEvent` in `billing.py`.
-- Replace the in-memory `tokens_by_agent` dict with a write-through queue if
-  you want production-grade resilience against Kong outages.
-- Connect Stripe in Konnect to turn the upcoming charges into real customer
-  invoices.
